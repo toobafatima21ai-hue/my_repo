@@ -2,3 +2,4 @@ arr = [1, 2, 3, 4, 5]
 print(arr[1:4])   # [2, 3, 4]
 print(arr[:3])    # [1, 2, 3]
 print(arr[::2])   # [1, 3, 5]
+print("this is version 2")
